@@ -8,7 +8,7 @@ You will need a few things to debug firmware with MK404:
 ## The Meat and Potatoes:
 1. Launch MK404 with any options required (SD filenames, `-f`, etc), *AND* the `--gdb` argument. MK404 will pause on startup.
 2. Start `avr-gdb` in a terminal
-3. Load the debug symbols: `(gdb) load Firmware.ino.elf`
+3. Load the debug symbols: `(gdb) file Firmware.ino.elf`
 4. Set any breakpoints you wish, e.g. `b file:line` or `b <function>`
 5. Connect to the target: `target extended-remote :1234`
 6. GDB will halt execution and you'll see: `0x00000000 in __vectors ()`
