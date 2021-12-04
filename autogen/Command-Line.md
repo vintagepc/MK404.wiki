@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+rev5bc62ae-modified *
+*            dev1+rev3bfe0ee-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
@@ -12,14 +12,14 @@ USAGE:
             |Quad_Avg|Quad_HR|Tube_Avg|Tube_HR>] [-F <filename>] [-f
             <filename>] [-g <none|lite|fancy|bear>] [--gdb] [--image-size
             <128M|1G|256M|2G|32M|512M|64M>] [-k] [--klipper] [--lcd-scheme
-            <0-2>] [-l] [--marlin] [-m] [-n] [--script <filename.txt>]
-            [--scripthelp] [--sdimage <filename.img>] [-s] [--skew-correct]
-            [--test] [--terminal] [-t <string>] ...  [--tracerate
-            <integer>] [-v] ...  [-w] [--] [--version] [-h] <IPCPrinter
-            |IPCPrinter_MMU2|Prusa_CW1|Prusa_CW1S|Prusa_MK1_mR13
-            |Prusa_MK25S_mR13|Prusa_MK25_mR13|Prusa_MK2MMU_mR13
-            |Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2|Prusa_MK3S
-            |Prusa_MK3SMMU2|Prusa_MMU2|Test_Printer>
+            <0-2>] [-l] [--marlin] [-m] [-n] [-p <enabled|disabled>]
+            [--script <filename.txt>] [--scripthelp] [--sdimage
+            <filename.img>] [-s] [--skew-correct] [--test] [--terminal] [-t
+            <string>] ...  [--tracerate <integer>] [-v] ...  [-w] [--]
+            [--version] [-h] <IPCPrinter|IPCPrinter_MMU2|Prusa_CW1
+            |Prusa_CW1S|Prusa_MK1_mR13|Prusa_MK25S_mR13|Prusa_MK25_mR13
+            |Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2
+            |Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2|Test_Printer>
 
 
 Where: 
@@ -91,6 +91,9 @@ Where:
      Disable any special hackery that might have been implemented for a
      board to run its manufacturer firmware, e.g. if you want to run stock
      marlin and have issues. Effects depend on the board and firmware.
+
+   -p <enabled|disabled>,  --softPWM <enabled|disabled>
+     enable/disable software PWM (currently only valid for MK2)
 
    --script <filename.txt>
      Execute the given script. Use --scripthelp for syntax.
