@@ -45,6 +45,7 @@ You will need the following in addition to the standard Clang toolchain:
 * `brew cask install xquartz`
 * `brew tap osx-cross/avr`
 * `brew install libelf freeglut glew SDL avr-gcc libpng`
+* If you get errors along the lines of "cannot open display", you may need to reboot your system and then try again.
 
 #### Note on OpenGL Deprecation
 
