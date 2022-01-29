@@ -1,6 +1,6 @@
 ```
 ***************************************
-*            dev1+rev6355af9-modified *
+*                     v1.1.2-modified *
 * This is a DEV version. Features may *
 * behave unexpectedly, or not at all. *
 ***************************************
