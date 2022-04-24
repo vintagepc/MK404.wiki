@@ -1,27 +1,26 @@
 ```
 #***************************************
-#*            dev1+rev2444165-modified *
+#*            dev1+revec4c9d6-modified *
 #* This is a DEV version. Features may *
 #* behave unexpectedly, or not at all. *
 #***************************************
 
 USAGE: 
 
-   ./MK404  [--markdown] [-b] [--bootloader-file <file:*.hex>]
+   ./MK404  [--markdown] [-b] [--bootloader-file <file:hex>]
             [--colour-extrusion] [--complete-bash] [--complete-zsh] [-d]
             ... [--debugcore] [--extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg
-            |Tube_HR>] [-F <file:*.hex|*.afx|*.elf>] [-f <file:*.hex|*.afx
-            |*.elf>] [-g <none|lite|fancy|bear>] [--gdb] [--image-size
-            <128M|1G|256M|2G|32M|512M|64M>] [-k] [--klipper] [--lcd-scheme
-            <0|1|2>] [--legacythermal] [-l] [--marlin] [-m] [-n] [-p
-            <enabled|disabled>] [--script <file:*.txt>] [--scripthelp]
-            [--sdimage <file:*.img|*.bin>] [-s] [--skew-correct] [--test]
-            [--terminal] [-t <string>] ... [--tracerate <integer>] [-v] ...
-            [-w] [--] [--version] [-h] <IPCPrinter|IPCPrinter_MMU2
-            |Prusa_CW1|Prusa_CW1S|Prusa_MK1_mR13|Prusa_MK25S_mR13
-            |Prusa_MK25_mR13|Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3
-            |Prusa_MK3MMU2|Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2
-            |Test_Printer>
+            |Tube_HR>] [-F <file:hex|afx|elf>] [-f <file:hex|afx|elf>] [-g
+            <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
+            |32M|512M|64M>] [-k] [--klipper] [--lcd-scheme <0|1|2>]
+            [--legacythermal] [-l] [--marlin] [-m] [-n] [-p <enabled
+            |disabled>] [--script <file:txt>] [--scripthelp] [--sdimage
+            <file:img|bin>] [-s] [--skew-correct] [--test] [--terminal] [-t
+            <string>] ... [--tracerate <integer>] [-v] ... [-w] [--]
+            [--version] [-h] <IPCPrinter|IPCPrinter_MMU2|Prusa_CW1
+            |Prusa_CW1S|Prusa_MK1_mR13|Prusa_MK25S_mR13|Prusa_MK25_mR13
+            |Prusa_MK2MMU_mR13|Prusa_MK2_mR13|Prusa_MK3|Prusa_MK3MMU2
+            |Prusa_MK3S|Prusa_MK3SMMU2|Prusa_MMU2|Test_Printer>
 
 
 Where: 
@@ -33,7 +32,7 @@ Where:
      Run bootloader on first start instead of going straight to the
      firmware.
 
-   --bootloader-file <file:*.hex>
+   --bootloader-file <file:hex>
      Specifies a .hex file to load as the bootloader. If empty, () no
      bootloader is loaded, if unspecified the default is used.
 
@@ -57,11 +56,11 @@ Where:
      Set Print visual type. HR options create a LOT of triangles, do not
      use for large prints!
 
-   -F <file:*.hex|*.afx|*.elf>,  --firmware2 <file:*.hex|*.afx|*.elf>
+   -F <file:hex|afx|elf>,  --firmware2 <file:hex|afx|elf>
      secondary hex/afx/elf Firmware file to load to MMU, if present
      (default MM-control-01.hex)
 
-   -f <file:*.hex|*.afx|*.elf>,  --firmware <file:*.hex|*.afx|*.elf>
+   -f <file:hex|afx|elf>,  --firmware <file:hex|afx|elf>
      hex/afx/elf Firmware file to load (default MK3S.afx)
 
    -g <none|lite|fancy|bear>,  --graphics <none|lite|fancy|bear>
@@ -106,14 +105,14 @@ Where:
    -p <enabled|disabled>,  --softPWM <enabled|disabled>
      enable/disable software PWM (currently only valid for MK2)
 
-   --script <file:*.txt>
+   --script <file:txt>
      Execute the given script. Use --scripthelp for syntax.
 
    --scripthelp
      Prints the available scripting commands for the current
      printer/context
 
-   --sdimage <file:*.img|*.bin>
+   --sdimage <file:img|bin>
      Use the given SD card .img file instead of the default
 
    -s,  --serial
