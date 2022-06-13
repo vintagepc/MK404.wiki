@@ -1,6 +1,6 @@
 ```
 #***************************************
-#*            dev1+reva4215fa-modified *
+#*            dev1+rev41b23ee-modified *
 #* This is a DEV version. Features may *
 #* behave unexpectedly, or not at all. *
 #***************************************
@@ -11,8 +11,8 @@ USAGE:
             [--colour-extrusion] [--complete-bash] [--complete-zsh] [-d]
             ... [--debugcore] [--extrusion <Line|Quad_Avg|Quad_HR|Tube_Avg
             |Tube_HR>] [-F <file:hex|afx|elf>] [-f <file:hex|afx|elf>] [-g
-            <none|lite|fancy|bear>] [--gdb] [--image-size <128M|1G|256M|2G
-            |32M|512M|64M>] [-k] [--klipper] [--lcd-scheme <0|1|2>]
+            <none|lite|fancy|bear>] [--gdb2] [--gdb] [--image-size <128M|1G
+            |256M|2G|32M|512M|64M>] [-k] [--klipper] [--lcd-scheme <0|1|2>]
             [--legacythermal] [-l] [--marlin] [-m] [-n] [-p <enabled
             |disabled>] [--script <file:txt>] [--scripthelp] [--sdimage
             <file:img|bin>] [-s] [--skew-correct] [--test] [--terminal] [-t
@@ -66,6 +66,9 @@ Where:
    -g <none|lite|fancy|bear>,  --graphics <none|lite|fancy|bear>
      Whether to enable fancy (advanced) or lite (minimal advanced) visuals.
      If not specified, only the basic 2D visuals are shown.
+
+   --gdb2
+     Enable SimAVR's GDB support on the MMU/secondary board
 
    --gdb
      Enable SimAVR's GDB support
